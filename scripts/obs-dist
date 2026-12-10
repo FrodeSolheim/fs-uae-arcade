@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-PACKAGE_VERSION=3.2.21
+PACKAGE_VERSION=3.2.22
 
 ./bootstrap
 ./configure
